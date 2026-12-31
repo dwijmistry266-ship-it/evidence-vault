@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evidence-vault"
+version = "0.1.0"
+description = "File hashing and chain-of-custody logger with a tamper-evident ledger"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Dwij Mistry" }]
+keywords = ["digital-forensics", "chain-of-custody", "sha256", "evidence"]
+
+[project.scripts]
+evidence-vault = "evidence_vault.cli:main"
+
+[tool.setuptools]
+packages = ["evidence_vault"]
